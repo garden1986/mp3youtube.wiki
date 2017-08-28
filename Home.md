@@ -4,4 +4,3 @@
 
 Thanks for using our Service, and we hope we will see you again.
 
-![MP3Youtube](http://mp3-youtube-converter.com/wp-content/uploads/2017/02/mp3ytcon.png)(http://mp3-youtube-converter.com)
